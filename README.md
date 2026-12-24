@@ -6,4 +6,5 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-24 | [채널 배너를 애니메이션으로 교체](notices/2026-12-24-channel-animation-banner.md) |
 | 2026-12-24 | [채널 배너를 영상으로 교체](notices/2026-12-24-channel-video-banner.md) |
