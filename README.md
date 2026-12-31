@@ -6,6 +6,7 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026-12-31 | [영상 42편의 영어 제목과 설명 수정](notices/2026-12-31-us-english-titles.md) |
 | 2026-12-30 | [새벽야생 재생목록 공개](notices/2026-12-30-saebyeok-playlist.md) |
 | 2026-12-24 | [채널 배너를 애니메이션으로 교체](notices/2026-12-24-channel-animation-banner.md) |
 | 2026-12-24 | [채널 배너를 영상으로 교체](notices/2026-12-24-channel-video-banner.md) |
